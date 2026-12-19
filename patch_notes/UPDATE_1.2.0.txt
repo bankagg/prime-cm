@@ -1,0 +1,12 @@
+PRIME MANAGER GRAND 1.2.0 — WARN LIMIT AUTO-KICK
+
+• 5 active warnings = automatic removal from the current conversation.
+• Manual /warn and automatic anti-flood warnings both count.
+• /unwarn and /clearwarns deactivate warnings; they are excluded from the threshold.
+• Warning history is never deleted.
+• Founder and staff roles are exempt from automatic warning-limit kicks.
+• The bot records successful automatic kicks in the moderation audit log.
+• Existing SQLite data is preserved; migration is additive.
+
+VK NOTE
+The community needs permission to remove members from the conversation. If VK rejects the removal, the bot reports the failure; another warning can trigger a retry.

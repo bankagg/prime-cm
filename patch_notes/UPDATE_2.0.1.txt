@@ -1,0 +1,5 @@
+PRIME Manager GRAND 2.0.1 — CALLBACK SPINNER FIX
+
+Fixes the inline-button loading spinner by explicitly acknowledging each VK MESSAGE_EVENT with a snackbar response before running the action. Includes two acknowledgement fallbacks and detailed logs. Callback payload parsing now accepts decoded dictionaries and JSON strings. All previous commands and systems are preserved.
+
+If buttons still do not trigger, verify the community Long Poll event `message_event` is enabled. Check logs for `VK callback received` and `callback acknowledgement failed`.

@@ -1,0 +1,13 @@
+PRIME Manager GRAND 1.0.0 — PATCH FIX
+
+- Unified public role label: Основатель.
+- Added /static for founder: global counters, chat titles and peer IDs.
+- Added VIP welcome DM and /vhelp, /vc, /vrep.
+- VIP reports are marked with red/highest priority and sent to global staff.
+- Added timed report restrictions: /banrep and /unbanrep.
+- Report restrictions apply to /report and /vrep and expire automatically.
+- Added SQLite migrations for report priority and report bans.
+- Founder bypasses per-chat custom command restrictions.
+- Preserved existing tables and data through additive migrations.
+- Fixed a permission leak: global support agents can no longer run chat moderation/role commands just because they are support staff.
+- Antiflood now audits its automatic warning and attempts to remove the threshold-crossing message.

@@ -1,0 +1,14 @@
+PRIME MANAGER GRAND 1.1.0 — MODERATION PATCH
+
+NEW
+• /clearwarns ID — deactivate all active warnings; full warning history remains available. Admin role (60+) required.
+• /modlog [ID|@username] — view recent moderation actions, optionally filtered by member. Moderator role (40+) required.
+• Anti-flood memory cleanup and tracked-user cap for long-running uptime.
+
+SAFETY / COMPATIBILITY
+• No destructive database migration. Existing users, chats, tickets, VIP records and moderation history are preserved.
+• /audit remains available.
+• Back up data/prime_manager.sqlite3 before replacing project files.
+
+TESTS
+• Run: python -m unittest discover -s tests -v

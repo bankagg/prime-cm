@@ -1,0 +1,6 @@
+PRIME Manager GRAND 0.8.3 — legacy reports compatibility
+
+- Fixed ticket creation for legacy reports tables with mandatory reporter_id and topic fields.
+- INSERT now inspects the existing reports schema and supplies known legacy fields.
+- Added regression test using a legacy SQLite reports table.
+- Existing .env and SQLite data remain untouched.

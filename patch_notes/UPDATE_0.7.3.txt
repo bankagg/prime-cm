@@ -1,0 +1,13 @@
+PRIME Manager GRAND 0.7.3 — HOTFIX
+
+Исправления:
+1. Добавлен Database.global_report_history(report_id) для получения истории сообщений глобального тикета.
+2. Добавлена безопасная миграция global_staff.expires_at для старых SQLite-баз.
+
+Установка:
+1. Остановите бота.
+2. Распакуйте архив в C:\Users\HP\Desktop с заменой файла database\db.py.
+3. Не удаляйте .env и data\prime_manager.sqlite3.
+4. Выполните: python -m unittest discover -s tests -v
+
+Миграция добавляет недостающий столбец через ALTER TABLE и не удаляет существующие данные.
